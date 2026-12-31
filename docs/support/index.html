@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SemiNote · 사용자 지원</title><style>
+*{box-sizing:border-box}
+:root{color-scheme:light dark;--bg:#f5f8f7;--paper:#fff;--fg:#122e2a;--muted:#48645f;--accent:#006d5c;--rule:#d5e4df}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1111;--paper:#15211f;--fg:#f1faf7;--muted:#b6c9c5;--accent:#5edbc1;--rule:#344b46}}
+body{background:var(--bg);color:var(--fg);font:17px/1.75 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:800px;margin:auto;padding:0 24px 60px}
+nav,header,footer{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+nav{padding:24px 0;border-bottom:1px solid var(--rule);font-size:15px}
+header{margin-right:auto;font-size:21px;letter-spacing:-.6px}
+svg{width:42px;height:42px}
+a{color:var(--accent);text-underline-offset:4px}
+nav a{font-weight:600;text-decoration:none;padding:8px 0}
+nav a:hover{text-decoration:underline}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.2;letter-spacing:-.04em;margin:42px 0 16px}
+p{margin:8px 0;color:var(--muted)}
+.intro{font-size:19px;max-width:630px}
+small{font-size:14px;color:var(--muted)}
+article{margin:28px 0;background:var(--paper);border:1px solid var(--rule);border-radius:20px;padding:4px clamp(18px,4vw,36px)}
+section,details{padding:22px 0}
+article>*+*{border-top:1px solid var(--rule)}
+h2,summary{font-size:19px;line-height:1.5;margin:0;font-weight:650}
+summary{color:var(--accent);cursor:pointer}
+footer{justify-content:space-between;font-size:15px}
+@media(max-width:480px){main{padding:0 18px 40px}nav{gap:12px}header{font-size:18px;gap:8px}svg{width:33px;height:33px}body{font-size:16px}.intro{font-size:17px}}
+@media print{details>p{display:block}nav a{display:none}}
+</style></head>
+<body><main><nav><header><svg xmlns="http://www.w3.org/2000/svg" width="112" height="112" viewBox="0 0 1254 1254">
+  <defs>
+    <linearGradient id="teal" x1="0%" y1="0%" x2="90%" y2="100%">
+      <stop stop-color="#009985"/><stop offset="1" stop-color="#004044"/>
+    </linearGradient>
+  </defs>
+  <rect width="1254" height="1254" rx="278" fill="url(#teal)"/>
+  <path fill="white" d="M887 185a88 88 0 0 1 0 176H473a70 70 0 0 0 0 140H753C910 501 1006 646 985 820H827C856 723 798 640 721 640H473a227.5 227.5 0 0 1 0-455Z"/>
+  <path fill="#a3fbdc" d="M827 820H985C968 954 856 1044 734 1044H332a76 76 0 0 1 0-152H735Q805 892 827 820Z"/>
+  <path stroke="white" stroke-width="56" stroke-linecap="round" d="M460 724H680M460 819H680"/>
+<path stroke="#00796e" stroke-width="35" stroke-linecap="round" fill="none" d="M534 273H618M576 231V315M714 236L788 310M714 310L788 236"/>
+</svg>
+<strong>SemiNote</strong></header>
+<a href="../index.html">개인정보 처리방침</a><a href="en.html" lang="en">English</a></nav>
+<h1>사용자 지원</h1><p class="intro">계산을 시작하거나, 저장한 계산표를 열거나, 다른 기기에서 계산표를 가져오는 방법을 확인하세요.</p><small>최종 수정 2026년 12월 31일</small>
+<article><details><summary>계산 순서는 어떻게 정해지나요?</summary><p>같은 깊이의 행은 위에서 아래로 계산합니다. 들여쓰기하면 바로 앞 숫자부터 하나의 블록이 됩니다. 예를 들어 1 + 2 × 3의 마지막 행만 들여쓰면 1 + (2 × 3)으로 계산해 7이 됩니다.</p></details>
+<details><summary>계산표를 저장하고 수정하려면?</summary><p>계산 화면 상단에서 저장을 누르세요. 홈 → 열기 → 전체에서 다시 열 수 있습니다. 리뷰 화면에서 키패드를 표시하고 행을 누르면 값을 수정할 수 있습니다. 키패드 오른쪽 위의 위아래 화살표로 높이를 조정하세요.</p></details>
+<details><summary>QR 코드로 계산표를 주고받으려면?</summary><p>보내는 기기에서 공유 → 계산표 선택 → QR 코드 표시를 누르세요. 받는 기기에서는 홈 → QR 코드로 가져오기에서 카메라 열기 또는 사진에서 선택을 누릅니다. 내용을 확인하고 사본 저장을 누르세요. QR 용량을 초과하면 주변 기기 공유를 이용하세요.</p></details>
+<details><summary>주변 기기가 표시되지 않아요</summary><p>두 기기의 Wi-Fi와 로컬 네트워크 권한을 확인하세요. 한쪽은 공유 → 계산표 선택 → 주변 기기 공유를, 다른 쪽은 가져오기를 엽니다. 동물과 번호를 대조하고 요청을 수락하세요. 권한은 iOS 설정 → 앱 → 셈노트에서 변경할 수 있습니다.</p></details>
+<details><summary>PDF나 PNG를 편집할 수 있나요?</summary><p>PDF와 PNG는 열람용입니다. 상대방이 계산을 이어가야 한다면 주변 기기 공유 또는 데이터형 QR을 사용하세요. 앱을 삭제하기 전에 보관할 계산표의 편집 가능한 사본을 별도로 확보하세요.</p></details>
+<details><summary>문의하기 전에</summary><p>앱 버전, 기기 모델, iOS 또는 iPadOS 버전과 문제가 발생한 순서를 알려 주세요. 실제 지출 내역, 개인정보, 계산표 QR이 포함된 이미지는 보내지 마세요.</p></details>
+</article>
+<footer><div><strong>문의 · KIM, JIN WOO</strong><br><a href="mailto:jin1945@gmail.com">jin1945@gmail.com</a></div>
+<a href="../index.html">개인정보 처리방침</a></footer></main></body></html>
